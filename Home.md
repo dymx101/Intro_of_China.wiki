@@ -1,1 +1,2 @@
-Welcome to the Intro_of_China wiki!
+道可道非常道名可名非常名無名天地之始有名萬物之母    
+The Way that can be told of is not an Unvarying Way；The names that can be named are not unvarying names. It was from the Nameless that Heaven and Earth sprang；The named is but the mother that rears the ten thousand creatures，each after its kind. 
