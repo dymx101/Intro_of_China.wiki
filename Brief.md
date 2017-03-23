@@ -4,3 +4,5 @@
 4. People    
 5. Nature    
 6. Place of interests     
+7. Art    
+8. Religions    
