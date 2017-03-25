@@ -9,7 +9,9 @@ Seasons
 Spring    
 Summer    
 Autumn    
-Winter    
+Winter   
+
+Technology     
 
 Population    
 1,386,588,415 (as of 22/03/2017)    
